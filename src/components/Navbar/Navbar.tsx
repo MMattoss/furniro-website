@@ -1,4 +1,5 @@
 import loginIcon from "../../assets/login-icon.svg";
+import loggedUserIcon from "../../assets/logged-user-icon.svg";
 import cartIcon from "../../assets/cart-icon.svg";
 import { NavLink } from "react-router";
 import logo from "../../assets/logo.png";
@@ -70,7 +71,12 @@ const Navbar = () => {
 			<div className="flex items-center gap-8">
 				<div className="dropdown dropdown-hover dropdown-end">
 					<div tabIndex={0} role="button">
+					<SignedIn>
+						<img src={loggedUserIcon} alt="Account" />
+					</SignedIn>
+					<SignedOut>
 						<img src={loginIcon} alt="Login" />
+					</SignedOut>
 					</div>
 					<ul
 						tabIndex={0}
