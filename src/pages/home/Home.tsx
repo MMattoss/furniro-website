@@ -1,20 +1,11 @@
-import { useEffect } from "react";
 import mosaic from "../../assets/mosaic.png";
 import diningImage from "../../assets/category-dining.png";
 import livingRoomImage from "../../assets/category-living-room.png";
 import bathroomImage from "../../assets/category-bathroom.png";
 import Carousel from "./components/Carousel";
 import ProductsGrid from "../../components/ProductsGrid";
-import { useClerk } from "@clerk/clerk-react";
 
 const Home = () => {
-	const { signOut } = useClerk();
-	useEffect(() => {
-		signOut({
-			redirectUrl: "/",
-		});
-	}, [signOut]);
-	
 	return (
 		<>
 			<section

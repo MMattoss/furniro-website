@@ -19,18 +19,21 @@ export const OauthButton = ({ provider }: OauthButtonProp) => {
 			setLoading(true);
 			await signUp.authenticateWithRedirect({
 				strategy: providerCode,
-				redirectUrl: "/checkout",
+				redirectUrl: "/sso-callback",
 				redirectUrlComplete: "/checkout",
 			});
-			setLoading(false);
 		} catch (err) {
 			console.error("Err: ", err);
+		} finally {
+			setLoading(false);
 		}
 	};
 
 	if (provider === "google") {
 		return (
 			<button
+				type="button"
+				disabled={!isLoaded || loading}
 				onClick={() => handleSocialSubmit("oauth_google")}
 				className="btn rounded-full border drop-shadow-lg flex items-center justify-center"
 			>
@@ -50,6 +53,8 @@ export const OauthButton = ({ provider }: OauthButtonProp) => {
 	if (provider === "facebook") {
 		return (
 			<button
+				type="button"
+				disabled={!isLoaded || loading}
 				onClick={() => handleSocialSubmit("oauth_facebook")}
 				className="btn rounded-full border drop-shadow-lg flex items-center justify-center"
 			>
