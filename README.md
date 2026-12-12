@@ -49,6 +49,14 @@ npm run lint
 
 The production build is generated in `dist/`. For static hosting, configure the required Clerk environment variable before building and serve the contents of `dist/`. Because the application uses React Router's BrowserRouter, configure the host to serve `index.html` for client-side routes such as `/shop` and `/checkout`, while preserving actual asset files and any configured API routes. Verify direct navigation and page refreshes on the chosen host.
 
+## Deploy on Vercel
+
+Import this repository into Vercel and select the Vite framework preset. Use the repository root (`./`), `npm ci` for installation, `npm run build` for the build command, and `dist` for the output directory.
+
+Set `VITE_CLERK_PUBLISHABLE_KEY` in the Vercel project environment before deploying. Use a Clerk instance configured for the deployed domain and never expose a secret key in a `VITE_*` variable. Leave `VITE_PRODUCTS_API_URL` unset to use the bundled catalog fallback.
+
+The included `vercel.json` provides an SPA rewrite for React Router routes. After deployment, verify that the catalog images load, direct navigation and refresh work on `/shop` and `/cart`, and Clerk sign-in and protected checkout behave as expected.
+
 ## Scope and limitations
 
 This is a historical frontend portfolio project, not a production commerce service. The checkout demonstrates a billing and payment-selection interface; actual payment processing, order persistence and fulfillment are outside its scope. The bundled catalog is a small demonstration dataset, and the original AWS deployment is historical rather than a requirement of this version.
