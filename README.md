@@ -1,3 +1,6 @@
+<img width="1902" height="908" alt="furniro" src="https://github.com/user-attachments/assets/ce8ae8d1-dc17-444d-9db6-d5820c8387b1" />
+
+
 # Furniro
 
 Furniro is a furniture storefront I built as the third challenge during my scholarship at Compass UOL. My main goal was to put what I had learned about React and TypeScript into practice and gain hands-on experience deploying a web application. I originally hosted the site on an Amazon EC2 instance and stored the image assets in an Amazon S3 bucket.
