@@ -5,6 +5,8 @@
 
 Furniro is a furniture storefront I built as the third challenge during my scholarship at Compass UOL. My main goal was to put what I had learned about React and TypeScript into practice and gain hands-on experience deploying a web application. I originally hosted the site on an Amazon EC2 instance and stored the image assets in an Amazon S3 bucket.
 
+**[Live demo](https://furniro-website-gold.vercel.app)**
+
 [Original Furniro design in Figma](https://www.figma.com/design/E1F9AbyIRppkO2Ro1oP2tj/Desafio-3?node-id=0-1&p=f)
 
 ## Features
@@ -62,4 +64,8 @@ The included `vercel.json` provides an SPA rewrite for React Router routes. Afte
 
 ## Scope and limitations
 
-This is a historical frontend portfolio project, not a production commerce service. The checkout demonstrates a billing and payment-selection interface; actual payment processing, order persistence and fulfillment are outside its scope. The bundled catalog is a small demonstration dataset, and the original AWS deployment is historical rather than a requirement of this version.
+Furniro was developed during my scholarship at Compass UOL and represents an earlier stage of my journey as a software developer. I have since made targeted updates to restore the product catalog and make the application accessible online, while preserving most of the original implementation.
+
+The project is maintained as a portfolio showcase rather than a production-ready e-commerce application. The checkout demonstrates billing and payment selection, but does not implement payment processing, order persistence or fulfillment. The bundled catalog is a small demonstration dataset, and the original AWS infrastructure is no longer required.
+
+The code reflects my knowledge and engineering practices at the time of development, rather than my current standards. I chose to preserve it as a record of my progress in frontend development and my early experience with cloud deployment.
